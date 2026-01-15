@@ -164,17 +164,7 @@ print(response.json())
 - **Data Ingestion Issues:**  
   Ensure that your data files are correctly formatted and placed in the designated input directory. The system logs will provide information if any errors occur during ingestion.
 
-## Team Members
-
-| Name                | Role                                | Key Skills                                                   |
-|---------------------|-------------------------------------|--------------------------------------------------------------|
-| Raja Babu (21JE0740)| Team Lead / Backend & Integration   | Python, FastAPI, API Design, Slack SDK, System Architecture    |
-| Tak Abhishek (21JE0979)| Data Engineer / Pathway Specialist | Pathway, Real-Time Pipelines, Kafka/Streaming, Vector DBs, Python|
-| Ram Kumar (21JE0745) | AI/ML Engineer / RAG Architect      | Python, RAG Strategy, LLM APIs (OpenAI/Anthropic), Prompt Engineering, NLP |
-| Anand Bharti (21JE0102)| Frontend & UI/UX Developer          | HTML/CSS/JS, Streamlit/Gradio, API Consumption, UX Design         |
-| Anubhav Singh (21JE0141)| Support Developer / Data Validation | Python, Data Parsing (PDFs, JSON), Testing, Git                    |
-
-## Future Enhancements
+ Future Enhancements
 
 - Advanced document parsing and structured data extraction.
 - Multi-modal support (images, audio transcripts).
